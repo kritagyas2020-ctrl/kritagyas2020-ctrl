@@ -1,4 +1,4 @@
-# Hi, I'm kritagyas2020-ctrl 👋
+# Hi, I'm Kritagya Shakya 👋
 
 Welcome to my GitHub profile! I'm learning and building with C, HTML, CSS, and JavaScript. I enjoy writing clean code, solving problems, and creating small projects that help me practice and learn new concepts.
 
